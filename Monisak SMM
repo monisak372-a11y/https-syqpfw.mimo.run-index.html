@@ -1,0 +1,115 @@
+font-size: 14px;
+        }
+
+        .price-table td:last-child {
+            text-align: right;
+            font-weight: bold;
+            color: #2ecc71;
+        }
+
+        .btn-close {
+            background-color: #e74c3c;
+            color: white;
+            margin-top: 10px;
+        }
+
+        .btn-close:hover {
+            background-color: #c0392b;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="card">
+        <div class="card-icon">💎</div>
+        <div class="card-title">Monisak SMM</div>
+        <div class="card-desc">យើងខ្ញុំមានទទួលសេវាកម្មចាក់ Like Follower Viewer</div> 
+       <div class="btn-group">
+<a href="https://t.me/ChhiekMonisak" target="_blank" style="text-decoration">
+  <button class="btn btn-buy">ទិញឥឡូវនេះ</button>   
+</a>
+        <button class="btn btn-price" onclick="toggleModal(true)">មើលតម្លៃនៃសេវាកម្ម</button>
+        </div>
+    </div>
+    <div class="modal-overlay" id="priceModal">
+        <div class="modal-box">
+            <div class="modal-title">តម្លៃសេវាកម្មMonisak SMM</div>           
+            <table class="price-table">
+                <tr>
+                    <td colspan="2" class="table-category">Facebook & Page</td>
+                </tr>
+                <tr>
+                    <td>1K Followers</td>
+                    <td>0.50$</td>
+                </tr>
+                <tr>
+                    <td>5K Followers</td>
+                    <td>2.50$</td>
+                </tr>
+                <tr>
+                    <td>10K Followers</td>
+                    <td>5$</td>
+                </tr>
+                <tr>
+                    <td>100K Followers</td>
+                    <td>49$</td>
+                </tr>
+                <tr>
+                    <td colspan="2" class="table-category" style="border-left-color: #ff0050; margin-top: 10px;">TikTok</td>
+                </tr>
+                <tr>
+                    <td>1K Likes</td>
+                    <td>0.50$</td>
+                </tr>
+                <tr>
+                    <td>5K Likes</td>
+                    <td>2$</td>
+                </tr>
+                <tr>
+                    <td>10K Likes</td>
+                    <td>4$</td>
+                </tr>
+                <tr>
+                    <td>100K Likes</td>
+                    <td>49$</td>
+                </tr>
+                <tr>
+                    <td>1K Viewer</td>
+                    <td>0.10$</td>
+                </tr>
+                <tr>
+                    <td>5K Viewer</td>
+                    <td>0.50$</td>
+                </tr>
+                <tr>
+                    <td>10K Viewer</td>
+                    <td>1$</td>
+                </tr>
+                <tr>
+                    <td>100K Viewer</td>
+                    <td>10$</td>
+                </tr>
+            </table>
+            <button class="btn btn
+  close" onclick="toggleModal(false)">បិទវិញ</button>
+        </div>
+    </div>
+    <script>
+        function toggleModal(show) {
+            const modal = document.getElementById('priceModal');
+            if (show) {
+      modal.classList.add('active');
+            } else {
+      modal.classList.remove('active');
+            }
+        }
+        // ចុចខាងក្រៅប្រអប់ដើម្បីបិទ Popup
+        window.onclick = function(event) {
+            const modal = document.getElementById('priceModal');
+            if (event.target == modal) {
+    modal.classList.remove('active');
+            }
+        }
+    </script>
+</body>
+</html>
